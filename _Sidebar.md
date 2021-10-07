@@ -1,3 +1,3 @@
 1. Installation
 2. Usage
-[Usage](#Usage)
+[Usage](#sticky-text-3)
